@@ -33,3 +33,7 @@ npm run dev
 ## API 서버
 - Backend: http://localhost:3001
 - Frontend: http://localhost:5173
+
+## Git 커밋 규칙
+- 매 수정사항마다 커밋할 것
+- AI 서명(Co-Authored-By, Generated with Claude Code 등) 제거
