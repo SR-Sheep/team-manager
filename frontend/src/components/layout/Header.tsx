@@ -5,6 +5,7 @@ const pageTitles: Record<string, string> = {
   '/budget': '운영비 관리',
   '/team-events': '회식비 관리',
   '/equipment': '비품 관리',
+  '/settings': '설정',
 }
 
 export default function Header() {

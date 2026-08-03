@@ -1,5 +1,5 @@
 import { NavLink } from 'react-router-dom'
-import { Home, Wallet, Users, Package } from 'lucide-react'
+import { Home, Wallet, Users, Package, Settings } from 'lucide-react'
 import { cn } from '@/lib/utils'
 
 const navItems = [
@@ -7,6 +7,7 @@ const navItems = [
   { to: '/budget', icon: Wallet, label: '운영비 관리' },
   { to: '/team-events', icon: Users, label: '회식비 관리' },
   { to: '/equipment', icon: Package, label: '비품 관리' },
+  { to: '/settings', icon: Settings, label: '설정' },
 ]
 
 export default function Sidebar() {

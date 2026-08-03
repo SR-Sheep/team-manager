@@ -4,6 +4,7 @@ import Dashboard from './pages/Dashboard'
 import BudgetPage from './pages/BudgetPage'
 import TeamEventPage from './pages/TeamEventPage'
 import EquipmentPage from './pages/EquipmentPage'
+import SettingsPage from './pages/SettingsPage'
 
 function App() {
   return (
@@ -14,6 +15,7 @@ function App() {
           <Route path="budget" element={<BudgetPage />} />
           <Route path="team-events" element={<TeamEventPage />} />
           <Route path="equipment" element={<EquipmentPage />} />
+          <Route path="settings" element={<SettingsPage />} />
         </Route>
       </Routes>
     </BrowserRouter>
